@@ -32,7 +32,7 @@ ht-degree: 0%
 * 如何從頁面、伺服器和網站地圖讀取日期訊號，並忽略技術重新發佈
 * 如何檢閱建議，並將其在來源部署給AEM作者（與發佈分開）
 
->[!VIDEO](https://video.tv.adobe.com/v/3508688/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3508697/?captions=chi_hant&learn=on){transcript=true}
 
 >[!NOTE]
 >內容新鮮度目前鎖定部落格且頁面少於10,000頁的非電子商務網站，而部署在來源處的重新寫入作業需要合格的AEM as a Cloud Service網站。
